@@ -2,43 +2,56 @@
 
 **Artificial Intelligence · Data Science · Software Development · Computer Networks**
 
-📍 La Paz, Bolivia · [LinkedIn](https://www.linkedin.com/in/moises-martin-condori-yujra-b5b25616a/) · [YouTube](https://www.youtube.com/channel/UCTiyy8XA4tDG0RUxwAtSuEw)
+📍 La Paz, Bolivia
 
-Me apasionan las matemáticas, la programación y la investigación aplicada. Desarrollo soluciones tecnológicas integrando inteligencia artificial, análisis de datos, software y redes de computadoras.
+[LinkedIn](https://www.linkedin.com/in/moises-martin-condori-yujra-b5b25616a/) · [YouTube](https://www.youtube.com/channel/UCTiyy8XA4tDG0RUxwAtSuEw)
 
-También disfruto enseñar, compartir conocimientos y aprender a través de proyectos prácticos.
+## 💡 Acerca de mí
 
-## Áreas de interés
+Apasionado por las matemáticas, la programación, la ciencia y la tecnología. Me interesa la investigación y el desarrollo de soluciones mediante inteligencia artificial, ciencia de datos, ingeniería de software y telecomunicaciones.
 
-- Inteligencia Artificial: Machine Learning, Deep Learning, PLN, visión artificial, LLM y RAG.
-- Ciencia e ingeniería de datos: análisis, modelado estadístico, minería de datos, Big Data y visualización.
-- Desarrollo de software: aplicaciones web, APIs REST, bases de datos y automatización.
-- Redes e infraestructura: telecomunicaciones, SDN, AIOps y sistemas embebidos.
+Disfruto resolver problemas, aprender nuevas tecnologías y compartir conocimientos a través de la enseñanza.
 
-## Tecnologías y herramientas
+## 🔬 Áreas de interés
 
-| Área | Stack |
-| --- | --- |
-| Lenguajes | Python, SQL, R, JavaScript, Java, C/C++ |
-| IA y Machine Learning | Scikit-learn, PyTorch, TensorFlow, OpenCV, Hugging Face, Ollama, FAISS |
-| Ingeniería de datos | Pandas, Spark, Kafka, Hadoop, MinIO, Iceberg, Doris |
-| Bases de datos | PostgreSQL, Oracle, SQL Server, MySQL, MongoDB, Redis |
-| Backend y visualización | Flask, Django, Streamlit, Plotly, Power BI, Grafana |
-| Redes e infraestructura | Cisco, MikroTik, GNS3, Mininet, Linux, Docker, Git |
+- Inteligencia Artificial y Machine Learning.
+- Deep Learning, PLN, visión artificial e IA generativa.
+- Ciencia de Datos, Ingeniería de Datos y Big Data.
+- Desarrollo de Software y Bases de Datos.
+- Redes de Computadoras y Telecomunicaciones.
+- Matemáticas Aplicadas y Computación Científica.
+- Robótica, Electrónica e IoT.
 
-## Proyectos y líneas de trabajo
+## 🛠️ Tecnologías y herramientas
 
-| Proyecto | Enfoque | Estado |
-| --- | --- | --- |
-| Asistente de IA para redes | RAG con LLM locales, recuperación semántica y validación de configuraciones Cisco y MikroTik | Prototipo en desarrollo |
-| AIOps para redes SDN | Detección de anomalías y análisis de causa raíz mediante ML y modelado topológico | En desarrollo |
-| Football Analytics | Predicción de resultados, análisis estadístico y redes de pases | En desarrollo |
-| Big Data & Data Engineering | Flujos ETL, procesamiento por lotes y streaming con Spark y Kafka | Prácticas y proyectos |
+| Área | Tecnologías |
+| :--- | :--- |
+| Lenguajes de programación | Python, SQL, R, Java, JavaScript, TypeScript, C/C++ |
+| Inteligencia Artificial | TensorFlow, PyTorch, Scikit-learn, OpenCV, Hugging Face, Ollama, FAISS |
+| Ingeniería de Datos y Big Data | Pandas, Spark, Kafka, Hadoop, MinIO, Apache Iceberg, Apache Doris |
+| Bases de Datos | PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis |
+| Desarrollo de Software | Flask, Django, Streamlit, Git, Docker |
+| Visualización de Datos | Power BI, Plotly, Grafana, Apache Superset |
+| Redes e Infraestructura | Cisco, MikroTik, GNS3, Mininet, Wireshark, Linux |
+| Electrónica y Computación Científica | Arduino, Raspberry Pi, FPGA, MATLAB/Simulink |
 
-## Más sobre mí
+## 📚 Experiencia docente
 
-- Experiencia en investigación tecnológica, soporte e infraestructura TI.
-- Experiencia docente en programación, bases de datos y matemáticas.
-- Interés en robótica, electrónica, IoT y ciencia aplicada.
+Auxiliar de docencia universitaria por concurso de méritos, con experiencia en la enseñanza de:
 
-Siempre aprendiendo, construyendo y compartiendo conocimiento.
+- **Matemáticas:** Álgebra, Matemática Preuniversitaria, Matemática Discreta y Métodos Numéricos.
+- **Computación:** Programación y Bases de Datos.
+- **Electrónica:** Electrónica I, Sistemas Digitales y Fundamentos Digitales.
+
+Interesado en la elaboración de material educativo y laboratorios prácticos que faciliten el aprendizaje de las ciencias y la tecnología.
+
+## 🚀 Actualmente
+
+- Desarrollando soluciones de inteligencia artificial y software.
+- Investigando aplicaciones de Machine Learning y ciencia de datos.
+- Fortaleciendo conocimientos en ingeniería de datos y sistemas distribuidos.
+- Compartiendo conocimientos de programación y matemáticas.
+
+---
+
+*Aprender, investigar, construir y compartir conocimiento.*
